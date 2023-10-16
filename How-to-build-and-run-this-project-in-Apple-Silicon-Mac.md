@@ -7,7 +7,7 @@ brew tap homebrew/cask-versions
 brew install --cask zulu8
 ```
 
-You should add JAVA_HOME environment variable in `~/.zshrc`
+You should add `JAVA_HOME` environment variable in `~/.zshrc`
 
 ```
 export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
@@ -23,15 +23,16 @@ java -version # openjdk version "1.8.0_372"
 
 ## Install maven
 
-- In the project `pom.yml` it specifies version of maven to 3.6.1, but it is fine to use latest mvn 3(`3.9.5`)
+In the project `pom.yml` it specifies version of maven to `3.6.1`, but it is fine to use latest mvn 3(`3.9.5`). Maven does not keep all old version, so it is not easy to install `3.6.1`.
 
 ```shell
 brew install mvn
 ```
 
-## Install dependency through maven
+## Install project dependency through maven
 
 ```shell
+cd /DECALab1-Soot
 mvn clean install
 ```
 
