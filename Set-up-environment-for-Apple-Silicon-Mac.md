@@ -17,8 +17,8 @@ source ~/.zshrc
 Check everything works.
 
 ```
-echo $JAVA_HOME
-java --version
+echo $JAVA_HOME # /Library/Java/JavaVirtualMachines/temurin-8.jdk/Contents/Home
+java -version # openjdk version "1.8.0_372"
 ```
 
 ## Install maven
