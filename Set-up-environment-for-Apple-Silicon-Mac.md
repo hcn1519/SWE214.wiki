@@ -28,3 +28,15 @@ java -version # openjdk version "1.8.0_372"
 ```shell
 brew install mvn
 ```
+
+## Install dependency through maven
+
+```shell
+mvn clean install
+```
+
+## IDE Setup
+
+If you are using IntelliJ IDEA, go to the Project Structure(`cmd + ;`) and change both SDK and Language Level to Java 8
+<img width="1136" alt="Screenshot 2023-10-15 at 9 10 49 PM" src="https://github.com/hcn1519/SWE214/assets/13018877/6ba3ae8d-83ea-4bcb-84e5-4c342f00f308">
+
